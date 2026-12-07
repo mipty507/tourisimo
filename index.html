@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tourisimo Panama · Tours</title>
+<meta name="claude:search" content="Sitio web de una agencia de tours en Ciudad de Panamá: cinco excursiones con foto, precio y lo que incluye, galería por tour y reserva por WhatsApp. Estilo de sitio turístico con títulos manuscritos, tarjetas blancas y botones verde azulado, en español, inglés y francés.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: warm, sunny travel agency, simple and trustworthy
+   IDEA: a tour brochure from a Panama City guide: photo, price tag, "book on WhatsApp"
+   PICTURE: full-bleed photo of the Portobelo fort over the Caribbean, then real tour photos
+   COLOUR and TYPE: logo colours: Caribbean teal lead, sunset orange accent, gold on night; Dancing Script titles + Montserrat
+   LAYOUT: Jay Arias structure: white nav, photo hero, why cards, tour cards, steps, about, contact, footer */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0e1416);--soft:light-dark(#f2f7f7,#152024);--card:light-dark(#fff,#18252a);--ink:light-dark(#17313a,#e9f1f2);--mut:light-dark(#5a6f76,#a9bcc0);--teal:#14808f;--teal2:light-dark(#0f6a77,#3fb3c2);--sun:#f08a1c;--gold:#d4a84a;--night:#0b0b0f;--line:light-dark(#e3ecee,#26363b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Montserrat,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Dancing Script",cursive;font-weight:700;line-height:1.05;text-wrap:balance;margin:0}
+h2{font-size:clamp(36px,5vw,52px);text-align:center;color:var(--ink)}
+.lead{max-width:720px;margin:14px auto 0;text-align:center;color:var(--mut);font-size:17px}
+.band{padding:clamp(48px,6vw,88px) max(5vw,16px)}.wrap{max-width:1240px;margin:0 auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:10px 24px;border-radius:999px;border:0;font:600 16px Montserrat,sans-serif;text-decoration:none;cursor:pointer;transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}.btn:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+.bt{background:var(--teal);color:#fff}.bo{background:transparent;color:#fff;border:2px solid #fff}.bn{background:var(--night);color:#fff}
+svg.i{width:20px;height:20px;flex:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.nav{position:sticky;top:0;z-index:20;background:light-dark(rgba(255,255,255,.96),rgba(14,20,22,.96));border-bottom:1px solid var(--line);backdrop-filter:blur(6px)}
+.nav .wrap{display:flex;align-items:center;gap:20px;padding:10px max(3vw,14px);flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink)}
+.brand img{width:48px;height:48px;border-radius:50%}
+.brand b{font:700 28px "Dancing Script",cursive;color:var(--teal2)}
+.links{display:flex;gap:22px;margin-inline:auto;flex-wrap:wrap}
+.links a{color:var(--ink);text-decoration:none;font-weight:500}.links a:hover{color:var(--teal2)}
+.lang{display:flex;gap:4px}.lang button{min-width:40px;min-height:36px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:8px;font:600 13px Montserrat,sans-serif;cursor:pointer}
+.lang button[aria-pressed=true]{background:var(--teal);color:#fff;border-color:var(--teal)}
+@media(max-width:900px){.links{order:3;width:100%;justify-content:center;gap:16px;font-size:15px}.nav .wa-top{display:none}}
+</style>
+<header class="nav"><div class="wrap">
+ <a class="brand" href="#inicio"><img src="img/logo.jpg" alt="Tourisimo Panama"><b>Tourisimo Panama</b></a>
+ <nav class="links">
+  <a href="#inicio" data-t="n1">Inicio</a><a href="#tours" data-t="n2">Tours</a><a href="#nosotros" data-t="n3">Nosotros</a><a href="#contacto" data-t="n4">Contacto</a>
+ </nav>
+ <div class="lang" role="group" aria-label="Idioma"><button data-l="es">ES</button><button data-l="en">EN</button><button data-l="fr">FR</button></div>
+ <a class="btn bt wa-top wa" href="#contacto"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21l1.7-5A8.5 8.5 0 1 1 8 19.3z"/></svg>WhatsApp</a>
+</div></header>
+
+<style>
+.hero{position:relative;min-height:min(88vh,760px);display:grid;place-items:center;text-align:center;color:#fff;padding:90px 18px 60px;background:#0b2a33 url(img/caribe-5.jpg) center 35%/cover}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(6,24,30,.35),rgba(6,24,30,.55) 60%,rgba(6,24,30,.75))}
+.hero>div{position:relative;max-width:900px}
+.hero h1{font-size:clamp(44px,8vw,84px);text-shadow:0 3px 18px rgba(0,0,0,.4)}
+.hero p.sub{font-size:clamp(18px,2.4vw,26px);margin:14px 0 30px;font-weight:500}.hero p.sub i{color:var(--gold);font-style:normal}
+.cta{display:flex;gap:16px;justify-content:center;flex-wrap:wrap}
+.facts{display:flex;gap:28px;justify-content:center;flex-wrap:wrap;margin-top:44px;font-weight:500}
+.facts span{display:flex;align-items:center;gap:8px}.facts svg{color:var(--gold)}
+</style>
+<section class="hero" id="inicio"><div>
+ <h1 data-t="h1">¡Explora destinos y crea recuerdos!</h1>
+ <p class="sub" data-t="h2" data-html>Ciudad de Panamá <i>·</i> Canal <i>·</i> Caribe <i>·</i> Naturaleza</p>
+ <div class="cta"><a class="btn bt" href="#tours" data-t="c1">Elige tu tour</a><a class="btn bo wa" href="#contacto"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21l1.7-5A8.5 8.5 0 1 1 8 19.3z"/></svg>WhatsApp</a></div>
+ <div class="facts">
+  <span><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span data-t="f1">Ciudad de Panamá y alrededores</span></span>
+  <span><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 13l2-6h14l2 6v5H3z"/><circle cx="7.5" cy="18" r="1.5"/><circle cx="16.5" cy="18" r="1.5"/></svg><span data-t="f2">Te buscamos en tu hotel</span></span>
+  <span><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 12a8 8 0 1 1-3-6.2M20 4v5h-5"/></svg><span data-t="f3">5 tours de 65 a 130 USD</span></span>
+ </div>
+</div></section>
+
+<style>
+.why{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:26px;margin-top:40px}
+.why article{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:34px 26px;text-align:center;box-shadow:0 8px 24px light-dark(rgba(20,60,70,.07),rgba(0,0,0,.3))}
+.why .ic{width:76px;height:76px;border-radius:50%;background:var(--teal);color:#fff;display:grid;place-items:center;margin:0 auto 18px}.why .ic svg{width:32px;height:32px}
+.why h3{font:600 20px Montserrat,sans-serif;margin-bottom:10px}.why p{color:var(--mut);margin:0}
+</style>
+<section class="band"><div class="wrap">
+ <h2 data-t="w0">¿Por qué Tourisimo?</h2>
+ <div class="why">
+  <article><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg></div><h3 data-t="w1">Guía local</h3><p data-t="w1p">Somos de Panamá: te contamos la historia, la cultura y los rincones que no salen en las guías.</p></article>
+  <article><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 13l2-6h14l2 6v5H3z"/><circle cx="7.5" cy="18" r="1.5"/><circle cx="16.5" cy="18" r="1.5"/></svg></div><h3 data-t="w2">Recogida en tu hotel</h3><p data-t="w2p">Nos mandas tu ubicación por WhatsApp y te buscamos en tu hotel de Ciudad de Panamá, ida y vuelta.</p></article>
+  <article><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="6" width="18" height="12" rx="2"/><path d="M3 10h18"/></svg></div><h3 data-t="w3">Precios claros</h3><p data-t="w3p">Precio por persona y lo que incluye cada tour, escrito antes de reservar. Sin sorpresas.</p></article>
+ </div>
+</div></section>
+
+<style>
+.tours{background:var(--soft)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:26px;margin-top:44px}
+.card{background:var(--card);border-radius:20px;padding:16px;display:flex;flex-direction:column;box-shadow:0 8px 24px light-dark(rgba(20,60,70,.08),rgba(0,0,0,.35))}
+.card .ph{position:relative;border-radius:14px;overflow:hidden;aspect-ratio:4/3;border:0;padding:0;cursor:pointer;background:#cfe3e6}
+.card .ph img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .4s}.card .ph:hover img{transform:scale(1.05)}
+.card .ph span{position:absolute;right:10px;bottom:10px;background:rgba(0,0,0,.6);color:#fff;font-size:13px;padding:3px 10px;border-radius:99px}
+.card .hd{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;margin:16px 0 8px}
+.card h3{font-size:27px;color:var(--ink)}
+.price{background:var(--teal);color:#fff;font-weight:700;padding:5px 13px;border-radius:99px;white-space:nowrap;font-size:15px}
+.card p{color:var(--mut);margin:0 0 16px;flex:1}
+.card .btn{width:100%;border-radius:10px;margin-top:8px}
+.note{margin:28px auto 0;text-align:center;color:var(--mut);font-size:14px;max-width:760px}
+</style>
+<section class="band tours" id="tours"><div class="wrap">
+ <h2 data-t="t0">Elige tu tour</h2>
+ <p class="lead" data-t="t0p">Las excursiones más lindas desde Ciudad de Panamá, con recogida en tu hotel. Precios por persona.</p>
+ <div class="grid" id="grid"></div>
+ <p class="note" data-t="tn">Reserva por WhatsApp: dinos el tour, la fecha y cuántas personas son. Confirmamos la hora de recogida.</p>
+</div></section>
+
+<style>
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:30px;margin-top:40px;counter-reset:s}
+.steps div{text-align:center;padding:0 10px}
+.steps b{display:grid;place-items:center;width:56px;height:56px;margin:0 auto 14px;border-radius:50%;background:var(--sun);color:#fff;font:700 24px Montserrat,sans-serif}
+.steps h3{font:600 19px Montserrat,sans-serif;margin-bottom:8px}.steps p{color:var(--mut);margin:0}
+</style>
+<section class="band"><div class="wrap">
+ <h2 data-t="s0">Así de fácil</h2>
+ <div class="steps">
+  <div><b>1</b><h3 data-t="s1">Elige tu tour</h3><p data-t="s1p">Mira las fotos y lo que incluye cada excursión.</p></div>
+  <div><b>2</b><h3 data-t="s2">Escríbenos por WhatsApp</h3><p data-t="s2p">Fecha, número de personas y el nombre de tu hotel.</p></div>
+  <div><b>3</b><h3 data-t="s3">Te buscamos en tu hotel</h3><p data-t="s3p">Te recogemos a la hora acordada y te dejamos de vuelta.</p></div>
+ </div>
+</div></section>
+
+<style>
+.about{background:var(--night);color:#f3efe6}
+.ab{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,5vw,64px);align-items:center}
+.ab .pics{display:grid;grid-template-columns:1fr 1fr;gap:14px}.ab .pics img{width:100%;height:100%;aspect-ratio:3/4;object-fit:cover;border-radius:16px}
+.ab .pics img:first-child{margin-top:36px}
+.about h2{text-align:left;color:var(--gold)}.about p{color:#d9d4c8;font-size:17px}
+.about ul{padding-left:20px;color:#d9d4c8}.about li{margin:6px 0}
+@media(max-width:760px){.ab{grid-template-columns:1fr}.ab .pics{order:2}}
+</style>
+<section class="band about" id="nosotros"><div class="wrap ab">
+ <div class="pics"><img src="img/embera-2.jpg" alt="" loading="lazy"><img src="img/city-3.jpg" alt="" loading="lazy"></div>
+ <div>
+  <h2 data-t="a0">Quiénes somos</h2>
+  <p data-t="a1">Tourisimo Panama es una agencia de tours de Ciudad de Panamá. No tenemos oficina: vamos a buscarte directamente a tu hotel y te llevamos a conocer lo mejor del país, del Canal a las islas del Caribe.</p>
+  <ul>
+   <li data-t="a2">Grupos pequeños y trato cercano</li>
+   <li data-t="a3">Comunidades emberá, monos, playas, historia y aventura</li>
+   <li data-t="a4">Atención en español e inglés</li>
+  </ul>
+ </div>
+</div></section>
+
+<style>
+.ct{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:26px;margin-top:40px}
+.ct article{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:30px}
+.ct h3{font-size:30px;color:var(--teal2);margin-bottom:12px}.ct p{color:var(--mut);margin:0 0 16px}
+.big{font:700 22px Montserrat,sans-serif;color:var(--ink)}
+</style>
+<section class="band" id="contacto" style="background:var(--soft)"><div class="wrap">
+ <h2 data-t="k0">Contáctanos</h2>
+ <div class="ct">
+  <article><h3 data-t="k1">Reserva por WhatsApp</h3><p data-t="k1p">La forma más rápida: te respondemos y confirmamos la hora de recogida.</p><p class="big" id="waNum"></p><a class="btn bt wa" href="#contacto"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21l1.7-5A8.5 8.5 0 1 1 8 19.3z"/></svg><span data-t="k1b">Escribir por WhatsApp</span></a></article>
+  <article><h3 data-t="k2">Dónde estamos</h3><p data-t="k2p">Estamos en Ciudad de Panamá, sin oficina física: te recogemos en tu hotel o en el punto que nos indiques. Envíanos tu ubicación por WhatsApp.</p><p class="big" data-t="k2b">Ciudad de Panamá, Panamá</p></article>
+ </div>
+</div></section>
+
+<style>
+footer{background:var(--night);color:#cfc9bc;text-align:center;padding:40px 18px 90px;font-size:14px}
+footer img{width:84px;height:84px;border-radius:50%;display:block;margin:0 auto 12px}
+footer b{font:700 26px "Dancing Script",cursive;color:var(--gold)}
+.fab{position:fixed;right:18px;bottom:18px;z-index:30;width:62px;height:62px;border-radius:50%;background:#25a35a;color:#fff;display:grid;place-items:center;box-shadow:0 6px 20px rgba(0,0,0,.3)}
+.fab svg{width:30px;height:30px}
+</style>
+<footer>
+ <img src="img/logo.jpg" alt="Tourisimo Panama"><b>Tourisimo Panama</b>
+ <p data-t="ft">Explora destinos y crea recuerdos · Ciudad de Panamá</p>
+ <p>© 2026 Tourisimo Panama</p>
+</footer>
+<a class="fab wa" href="#contacto" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21l1.7-5A8.5 8.5 0 1 1 8 19.3z"/></svg></a>
+
+<style>
+dialog{border:0;padding:0;border-radius:20px;width:min(920px,94vw);max-height:92vh;background:var(--card);color:var(--ink)}
+dialog::backdrop{background:rgba(5,15,18,.7)}
+.dg{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr)}
+.gal{position:relative;background:#000}
+.strip{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;height:100%;max-height:92vh;scrollbar-width:none}
+.strip img{flex:0 0 100%;width:100%;height:min(78vh,620px);object-fit:cover;scroll-snap-align:center}
+.gal button{position:absolute;top:50%;transform:translateY(-50%);width:44px;height:44px;border-radius:50%;border:0;background:rgba(255,255,255,.9);font-size:22px;cursor:pointer;color:#111}
+.gal .pv{left:10px}.gal .nx{right:10px}.gal .cnt{position:absolute;bottom:10px;left:50%;transform:translateX(-50%);background:rgba(0,0,0,.6);color:#fff;padding:3px 12px;border-radius:99px;font-size:13px}
+.inf{padding:28px;overflow:auto;max-height:min(78vh,620px)}
+.inf h3{font-size:34px;margin:6px 0 12px}.inf ul{padding-left:20px;color:var(--mut)}.inf li{margin:6px 0}
+.x{position:absolute;top:10px;right:10px;z-index:3;width:44px;height:44px;border-radius:50%;border:0;background:rgba(0,0,0,.6);color:#fff;font-size:22px;cursor:pointer}
+@media(max-width:760px){.dg{grid-template-columns:1fr}.strip img{height:52vh}.inf{max-height:none}}
+</style>
+<dialog id="dlg"><button class="x" id="dx" aria-label="Cerrar">×</button><div class="dg">
+ <div class="gal"><div class="strip" id="strip"></div><button class="pv" id="pv" aria-label="Anterior">‹</button><button class="nx" id="nx" aria-label="Siguiente">›</button><span class="cnt" id="cnt"></span></div>
+ <div class="inf"><span class="price" id="dp"></span><h3 id="dt"></h3><ul id="dl"></ul><a class="btn bt wa" id="db" href="#contacto" style="width:100%;border-radius:10px"></a></div>
+</div></dialog>
+
+<script>
+{
+/* Número de WhatsApp de Tourisimo, solo cifras con el 507 (ej. "50761234567"). Vacío = los botones llevan a Contacto. */
+const WA = "50766594845";
+
+const ser=(p,n)=>Array.from({length:n},(_,i)=>`img/${p}-${i+1}.jpg`);
+const TOURS=[
+ {id:"embera",price:90,cover:"img/embera-3.jpg",photos:[...ser("embera",9),"img/lago-piraguas.jpg","img/cocina-embera.jpg"],
+  n:{es:"Comunidad emberá",en:"Emberá community",fr:"Communauté emberá"},
+  d:{es:"En piragua por el río Chagres hasta una comunidad emberá: cultura, danzas, almuerzo típico y baño en cascada.",en:"By dugout canoe up the Chagres River to an Emberá village: culture, dances, traditional lunch and a waterfall swim.",fr:"En pirogue sur le río Chagres jusqu'à une communauté emberá : culture, danses, déjeuner traditionnel et baignade en cascade."},
+  inc:{es:["Transporte ida y vuelta desde tu hotel","Guía","Piragua por el río Chagres","Frutas y almuerzo tradicional","Danzas y explicación de la cultura emberá","Baño en cascada o en el río","Impuestos de la comarca y del gobierno incluidos"],
+       en:["Round-trip transport from your hotel","Guide","Dugout canoe on the Chagres River","Fruit and traditional lunch","Dances and an introduction to Emberá culture","Swim at a waterfall or in the river","Community and government fees included"],
+       fr:["Transport aller-retour depuis ton hôtel","Guide","Pirogue sur le río Chagres","Fruits et déjeuner traditionnel","Danses et explication de la culture emberá","Baignade en cascade ou en rivière","Taxes de la comarca et du gouvernement comprises"]}},
+ {id:"monos",price:65,cover:"img/monos-3.jpg",photos:ser("monos",10),
+  n:{es:"Isla de los Monos",en:"Monkey Island",fr:"Île aux singes"},
+  d:{es:"Paseo en bote por el lago Gatún, el lago del Canal, para ver monos y fauna en su hábitat.",en:"Boat ride on Gatun Lake, the Canal's lake, to see monkeys and wildlife in their habitat.",fr:"Balade en bateau sur le lac Gatún, le lac du canal, pour voir les singes et la faune dans leur milieu."},
+  inc:{es:["Transporte ida y vuelta desde tu hotel","Paseo en bote por el lago Gatún","Frutas y nueces para los monos"],
+       en:["Round-trip transport from your hotel","Boat ride on Gatun Lake","Fruit and nuts for the monkeys"],
+       fr:["Transport aller-retour depuis ton hôtel","Balade en bateau sur le lac Gatún","Fruits et noix pour les singes"]}},
+ {id:"caribe",price:130,cover:"img/caribe-9.jpg",photos:[...ser("caribe",11)],
+  n:{es:"Caribe y Portobelo",en:"Caribbean & Portobelo",fr:"Caraïbes et Portobelo"},
+  d:{es:"Bote por las islas del Caribe, snorkel, almuerzo frente al mar y el fuerte histórico de Portobelo.",en:"Boat trip around Caribbean islands, snorkelling, lunch by the sea and the historic Portobelo fort.",fr:"Bateau dans les îles des Caraïbes, snorkeling, déjeuner face à la mer et le fort historique de Portobelo."},
+  inc:{es:["Transporte ida y vuelta desde tu hotel y guía","Bote: Túnel del Amor, piscina natural, isla Linton, isla Mamey e isla Boca Chica","Snorkel con máscaras incluidas","Almuerzo + 1 bebida","Parada en el fuerte de Portobelo"],
+       en:["Round-trip transport from your hotel and guide","Boat: Love Tunnel, natural pool, Linton, Mamey and Boca Chica islands","Snorkelling, masks included","Lunch + 1 drink","Stop at Portobelo fort"],
+       fr:["Transport aller-retour depuis ton hôtel et guide","Bateau : tunnel de l'amour, piscine naturelle, îles Linton, Mamey et Boca Chica","Snorkeling, masques fournis","Déjeuner + 1 boisson","Arrêt au fort de Portobelo"]}},
+ {id:"city",price:65,cover:"img/city-6.jpg",photos:ser("city",8),
+  n:{es:"City tour y Canal",en:"City tour & Canal",fr:"City tour et canal"},
+  d:{es:"Casco Viejo, Cinta Costera, Calzada de Amador y el Canal de Panamá en un mismo día.",en:"Casco Viejo, Cinta Costera, Amador Causeway and the Panama Canal in one day.",fr:"Casco Viejo, Cinta Costera, chaussée d'Amador et canal de Panama dans la même journée."},
+  inc:{es:["Recogida y regreso en tu hotel","Casco Viejo","Cinta Costera y Calzada de Amador","Canal de Panamá","La entrada al centro de visitantes del Canal no está incluida"],
+       en:["Hotel pickup and drop-off","Casco Viejo","Cinta Costera and Amador Causeway","Panama Canal","Canal visitor center entrance not included"],
+       fr:["Prise en charge et retour à ton hôtel","Casco Viejo","Cinta Costera et chaussée d'Amador","Canal de Panama","L'entrée du centre des visiteurs du canal n'est pas comprise"]}},
+ {id:"utv",price:125,cover:"img/utv-2.jpg",photos:ser("utv",5),
+  n:{es:"UTV en San Carlos",en:"UTV in San Carlos",fr:"UTV à San Carlos"},
+  d:{es:"Aventura en UTV por el Pacífico: caminos de tierra, cruces de río, playa y cascada.",en:"UTV adventure on the Pacific side: dirt trails, river crossings, beach and a waterfall.",fr:"Aventure en UTV côté Pacifique : pistes, passages de rivière, plage et cascade."},
+  inc:{es:["Recorrido en UTV por San Carlos","Caminos de tierra y cruces de río","Playa y cascada","Pregúntanos la hora de salida y el transporte desde la ciudad"],
+       en:["UTV ride around San Carlos","Dirt trails and river crossings","Beach and waterfall","Ask us about start time and transport from the city"],
+       fr:["Balade en UTV à San Carlos","Pistes et passages de rivière","Plage et cascade","Demande-nous l'heure de départ et le transport depuis la ville"]}}
+];
+
+const TX={
+ es:{n1:"Inicio",n2:"Tours",n3:"Nosotros",n4:"Contacto",h1:"¡Explora destinos y crea recuerdos!",h2:"Ciudad de Panamá <i>·</i> Canal <i>·</i> Caribe <i>·</i> Naturaleza",c1:"Elige tu tour",f1:"Ciudad de Panamá y alrededores",f2:"Te buscamos en tu hotel",f3:"5 tours de 65 a 130 USD",
+  w0:"¿Por qué Tourisimo?",w1:"Guía local",w1p:"Somos de Panamá: te contamos la historia, la cultura y los rincones que no salen en las guías.",w2:"Recogida en tu hotel",w2p:"Nos mandas tu ubicación por WhatsApp y te buscamos en tu hotel de Ciudad de Panamá, ida y vuelta.",w3:"Precios claros",w3p:"Precio por persona y lo que incluye cada tour, escrito antes de reservar. Sin sorpresas.",
+  t0:"Elige tu tour",t0p:"Las excursiones más lindas desde Ciudad de Panamá, con recogida en tu hotel. Precios por persona.",tn:"Reserva por WhatsApp: dinos el tour, la fecha y cuántas personas son. Confirmamos la hora de recogida.",
+  s0:"Así de fácil",s1:"Elige tu tour",s1p:"Mira las fotos y lo que incluye cada excursión.",s2:"Escríbenos por WhatsApp",s2p:"Fecha, número de personas y el nombre de tu hotel.",s3:"Te buscamos en tu hotel",s3p:"Te recogemos a la hora acordada y te dejamos de vuelta.",
+  a0:"Quiénes somos",a1:"Tourisimo Panama es una agencia de tours de Ciudad de Panamá. No tenemos oficina: vamos a buscarte directamente a tu hotel y te llevamos a conocer lo mejor del país, del Canal a las islas del Caribe.",a2:"Grupos pequeños y trato cercano",a3:"Comunidades emberá, monos, playas, historia y aventura",a4:"Atención en español e inglés",
+  k0:"Contáctanos",k1:"Reserva por WhatsApp",k1p:"La forma más rápida: te respondemos y confirmamos la hora de recogida.",k1b:"Escribir por WhatsApp",k2:"Dónde estamos",k2p:"Estamos en Ciudad de Panamá, sin oficina física: te recogemos en tu hotel o en el punto que nos indiques. Envíanos tu ubicación por WhatsApp.",k2b:"Ciudad de Panamá, Panamá",ft:"Explora destinos y crea recuerdos · Ciudad de Panamá",
+  pp:"/ persona",see:"Ver detalles",book:"Reservar por WhatsApp",photos:"fotos",inc:"Incluye",soon:"WhatsApp: número muy pronto",msg:t=>`¡Hola Tourisimo! Quiero reservar el tour "${t}". Fecha: … Personas: … Hotel: …`,gen:"¡Hola Tourisimo! Quiero información sobre sus tours."},
+ en:{n1:"Home",n2:"Tours",n3:"About",n4:"Contact",h1:"Explore destinations, make memories!",h2:"Panama City <i>·</i> Canal <i>·</i> Caribbean <i>·</i> Nature",c1:"Choose your tour",f1:"Panama City & beyond",f2:"Hotel pickup",f3:"5 tours from USD 65 to 130",
+  w0:"Why Tourisimo?",w1:"Local guide",w1p:"We're from Panama: we share the history, the culture and the spots guidebooks miss.",w2:"Hotel pickup",w2p:"Send us your location on WhatsApp and we pick you up at your Panama City hotel, and bring you back.",w3:"Clear prices",w3p:"Price per person and what each tour includes, written before you book. No surprises.",
+  t0:"Choose your tour",t0p:"The best day trips from Panama City, with hotel pickup. Prices per person.",tn:"Book on WhatsApp: tell us the tour, the date and how many people. We'll confirm the pickup time.",
+  s0:"Easy as 1, 2, 3",s1:"Choose your tour",s1p:"Browse the photos and what each trip includes.",s2:"Message us on WhatsApp",s2p:"Date, number of people and your hotel name.",s3:"We pick you up",s3p:"We collect you at the agreed time and bring you back.",
+  a0:"About us",a1:"Tourisimo Panama is a tour company based in Panama City. We have no office: we come straight to your hotel and show you the best of the country, from the Canal to the Caribbean islands.",a2:"Small groups, personal service",a3:"Emberá communities, monkeys, beaches, history and adventure",a4:"Service in Spanish and English",
+  k0:"Contact us",k1:"Book on WhatsApp",k1p:"The quickest way: we reply and confirm your pickup time.",k1b:"Message on WhatsApp",k2:"Where we are",k2p:"We're based in Panama City with no physical office: we pick you up at your hotel or wherever you tell us. Send us your location on WhatsApp.",k2b:"Panama City, Panama",ft:"Explore destinations, make memories · Panama City",
+  pp:"/ person",see:"See details",book:"Book via WhatsApp",photos:"photos",inc:"Included",soon:"WhatsApp: number coming soon",msg:t=>`Hi Tourisimo! I'd like to book the "${t}" tour. Date: … People: … Hotel: …`,gen:"Hi Tourisimo! I'd like information about your tours."},
+ fr:{n1:"Accueil",n2:"Tours",n3:"Qui sommes-nous",n4:"Contact",h1:"Explore des destinations, crée des souvenirs !",h2:"Panama City <i>·</i> Canal <i>·</i> Caraïbes <i>·</i> Nature",c1:"Choisis ton tour",f1:"Panama City et alentours",f2:"Prise en charge à ton hôtel",f3:"5 tours de 65 à 130 USD",
+  w0:"Pourquoi Tourisimo ?",w1:"Guide local",w1p:"On est d'ici : on te raconte l'histoire, la culture et les coins que les guides oublient.",w2:"Prise en charge à l'hôtel",w2p:"Envoie ta localisation sur WhatsApp : on vient te chercher à ton hôtel de Panama City, et on te ramène.",w3:"Prix clairs",w3p:"Prix par personne et contenu de chaque tour, écrits avant de réserver. Pas de surprise.",
+  t0:"Choisis ton tour",t0p:"Les plus belles excursions depuis Panama City, avec prise en charge à l'hôtel. Prix par personne.",tn:"Réserve sur WhatsApp : indique le tour, la date et le nombre de personnes. On confirme l'heure de prise en charge.",
+  s0:"C'est simple",s1:"Choisis ton tour",s1p:"Regarde les photos et ce que comprend chaque excursion.",s2:"Écris-nous sur WhatsApp",s2p:"La date, le nombre de personnes et le nom de ton hôtel.",s3:"On vient te chercher",s3p:"On te prend à l'heure convenue et on te ramène.",
+  a0:"Qui sommes-nous",a1:"Tourisimo Panama est une agence de tours de Panama City. Pas de bureau : on vient te chercher directement à ton hôtel pour te faire découvrir le meilleur du pays, du canal aux îles des Caraïbes.",a2:"Petits groupes, accueil chaleureux",a3:"Communautés emberá, singes, plages, histoire et aventure",a4:"Accueil en espagnol et en anglais",
+  k0:"Contacte-nous",k1:"Réserver sur WhatsApp",k1p:"Le plus rapide : on te répond et on confirme l'heure de prise en charge.",k1b:"Écrire sur WhatsApp",k2:"Où nous trouver",k2p:"On est à Panama City, sans bureau : on te prend à ton hôtel ou à l'endroit que tu nous indiques. Envoie-nous ta localisation sur WhatsApp.",k2b:"Panama City, Panama",ft:"Explore des destinations, crée des souvenirs · Panama City",
+  pp:"/ personne",see:"Voir les détails",book:"Réserver sur WhatsApp",photos:"photos",inc:"Compris",soon:"WhatsApp : numéro bientôt disponible",msg:t=>`Bonjour Tourisimo ! Je voudrais réserver le tour « ${t} ». Date : … Personnes : … Hôtel : …`,gen:"Bonjour Tourisimo ! Je voudrais des informations sur vos tours."}
+};
+
+let L="es";
+try{const s=localStorage.getItem("tl");if(TX[s])L=s;else{const n=(navigator.language||"es").slice(0,2);if(TX[n])L=n}}catch(e){}
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const waLink=t=>WA?`https://wa.me/${WA}?text=${encodeURIComponent(t)}`:"#contacto";
+const waIcon='<svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21l1.7-5A8.5 8.5 0 1 1 8 19.3z"/></svg>';
+
+function render(){
+ const T=TX[L];document.documentElement.lang=L;
+ document.querySelectorAll("[data-t]").forEach(e=>{const v=T[e.dataset.t];if(v==null)return;if(e.hasAttribute("data-html"))e.innerHTML=v;else e.textContent=v});
+ document.querySelectorAll(".lang button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.l===L));
+ $("#grid").innerHTML=TOURS.map((t,i)=>`<article class="card">
+  <button class="ph" data-i="${i}" aria-label="${esc(t.n[L])}"><img src="${t.cover}" alt="${esc(t.n[L])}" loading="lazy"><span>${t.photos.length} ${T.photos}</span></button>
+  <div class="hd"><h3>${esc(t.n[L])}</h3><span class="price">${t.price} USD</span></div>
+  <p>${esc(t.d[L])}</p>
+  <button class="btn bn" data-i="${i}">${T.see} →</button>
+  <a class="btn bt" href="${waLink(T.msg(t.n[L]))}" ${WA?'target="_blank" rel="noopener"':''}>${waIcon}${T.book}</a></article>`).join("");
+ document.querySelectorAll(".wa:not(#db)").forEach(a=>{a.href=waLink(T.gen);if(WA){a.target="_blank";a.rel="noopener"}});
+ $("#waNum").textContent=WA?"+"+WA.replace(/^507(\d{4})(\d{4})$/,"507 $1-$2"):T.soon;
+}
+
+const dlg=$("#dlg"),strip=$("#strip");
+function open(i){
+ const t=TOURS[i],T=TX[L];
+ strip.innerHTML=t.photos.map(p=>`<img src="${p}" alt="${esc(t.n[L])}" loading="lazy">`).join("");
+ $("#dt").textContent=t.n[L];$("#dp").textContent=`${t.price} USD ${T.pp}`;
+ $("#dl").innerHTML=t.inc[L].map(x=>`<li>${esc(x)}</li>`).join("");
+ const b=$("#db");b.innerHTML=waIcon+T.book;b.href=waLink(T.msg(t.n[L]));if(WA){b.target="_blank";b.rel="noopener"}else b.onclick=()=>dlg.close();
+ strip.scrollLeft=0;count();
+ if(dlg.showModal)dlg.showModal();else dlg.setAttribute("open","");
+}
+function count(){const n=strip.children.length;const k=Math.round(strip.scrollLeft/(strip.clientWidth||1))+1;$("#cnt").textContent=`${Math.min(k,n)} / ${n}`}
+function go(d){strip.scrollBy({left:d*strip.clientWidth,behavior:"smooth"})}
+strip.addEventListener("scroll",count,{passive:true});
+$("#pv").onclick=()=>go(-1);$("#nx").onclick=()=>go(1);$("#dx").onclick=()=>dlg.close();
+dlg.addEventListener("click",e=>{if(e.target===dlg)dlg.close()});
+dlg.addEventListener("keydown",e=>{if(e.key==="ArrowRight")go(1);if(e.key==="ArrowLeft")go(-1)});
+$("#grid").addEventListener("click",e=>{const b=e.target.closest("[data-i]");if(b)open(+b.dataset.i)});
+document.querySelectorAll(".lang button").forEach(b=>b.onclick=()=>{L=b.dataset.l;try{localStorage.setItem("tl",L)}catch(e){}render()});
+render();
+}
+</script>
+</body>
+</html>
