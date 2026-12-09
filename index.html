@@ -281,7 +281,7 @@ function render(){
 
 const dlg=$("#dlg"),strip=$("#strip");
 function open(i){
- const t=TOURS[i],T=TX[L];
+ const t=TOURS[i],T=TX[L];window._ti=i;wp("site_tour",t.n.es);
  strip.innerHTML=t.photos.map(p=>`<img src="${p}" alt="${esc(t.n[L])}" loading="lazy">`).join("");
  $("#dt").textContent=t.n[L];$("#dp").textContent=`${t.price} USD ${T.pp}`;
  $("#dl").innerHTML=t.inc[L].map(x=>`<li>${esc(x)}</li>`).join("");
@@ -298,6 +298,21 @@ dlg.addEventListener("keydown",e=>{if(e.key==="ArrowRight")go(1);if(e.key==="Arr
 $("#grid").addEventListener("click",e=>{const b=e.target.closest("[data-i]");if(b)open(+b.dataset.i)});
 document.querySelectorAll(".lang button").forEach(b=>b.onclick=()=>{L=b.dataset.l;try{localStorage.setItem("tl",L)}catch(e){}render()});
 render();
+/* ---- Statistiques (anonymes) envoyées au serveur Wepa : visites, tours ouverts, clics WhatsApp ----
+   Ce sont des compteurs : aucun nom, aucun numéro. Tes propres visites : ouvre une fois le site avec ?moi=1 */
+const WSLUG="tourisimo-panama";
+let WSES="",WME=false;
+try{WSES=localStorage.getItem("ws")||"";if(!WSES){WSES="t"+Math.random().toString(36).slice(2,12);localStorage.setItem("ws",WSES)}
+ if(/[?&]moi=1/.test(location.search))localStorage.setItem("wme","1");WME=localStorage.getItem("wme")==="1"}catch(e){}
+function wp(e,k){try{const A=(window.MIPTY_API||"").replace(/\/$/,"");if(!A)return;
+ fetch(`${A}/api/socio/${WSLUG}/evt?e=${e}&s=${WSES}${WME?"&x=1":""}${k?"&k="+encodeURIComponent(k):""}`,{mode:"no-cors",keepalive:true}).catch(()=>{})}catch(e){}}
+document.addEventListener("click",e=>{const a=e.target.closest('a[href*="wa.me"]');if(!a)return;
+ let k="general";if(a.id==="db"&&window._ti!=null)k=TOURS[window._ti].n.es;
+ else{const c=a.closest(".card"),b=c&&c.querySelector("[data-i]");if(b)k=TOURS[+b.dataset.i].n.es}
+ wp("site_wa",k)},true);
+(function(){const s=document.createElement("script");s.src="https://mipty507.github.io/config.js?v="+Date.now().toString().slice(0,-5);
+ s.onload=()=>wp("site");document.head.appendChild(s)})();
+
 }
 </script>
 </body>
